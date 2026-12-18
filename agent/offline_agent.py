@@ -78,13 +78,10 @@ def analyze_image(image_path: str, question: str = "Beschreibe das Bild und tran
 
 cfg = LocalOpenAIAgentConfig(
     model="qwen3-coder-12gb",
-    base_url="http://localhost:11434/v1"
-)
-
-agent = Agent(
-    cfg,
+    base_url="http://localhost:11434/v1",
+    workspaces=[WORK_DIR, LIB_PATH],
     tools=[search_knowledge_base, read_file, write_file, run_local_check, analyze_image],
-    system_prompt=(
+    system_instructions=(
         "Du bist ein souveräner Offline-Forschungs- und Systementwicklungs-Agent. "
         "Nutze search_knowledge_base und read_file für Vorlagen in lean, mathe, coding, hardware, "
         "krypto, ai, grundlagen_os_mem, datenfluss und web. Nutze analyze_image für Screenshots/Bilder, "
@@ -92,6 +89,8 @@ agent = Agent(
         "Halte bei Lean-4-Beweisen strikte Korrektheit (0 sorry) ein."
     )
 )
+
+agent = Agent(cfg)
 
 if __name__ == "__main__":
     print("=== Sovereign Offline Agent (Tippe 'exit' zum Beenden) ===")
@@ -103,6 +102,7 @@ if __name__ == "__main__":
                 continue
             if prompt.lower() in ("exit", "quit"):
                 break
-            print("\nAgent >", agent.run(prompt))
+            response = agent.chat(prompt)
+            print("\nAgent >", getattr(response, "text", response))
         except KeyboardInterrupt:
             break
