@@ -2,7 +2,7 @@ import os
 import subprocess
 from google.antigravity import Agent, LocalOpenAIAgentConfig
 
-LIB_PATH = os.path.expanduser("~/UNIQUANT_Wissensbibliothek")
+LIB_PATH = os.path.expanduser("~/Offline_AI_KnowledgeBase")
 
 def search_knowledge_base(query: str, domain: str = "") -> str:
     """Sucht per grep nach Code, Taktiken oder Definitionen in der Wissensbibliothek."""
