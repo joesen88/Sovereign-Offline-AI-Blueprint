@@ -102,7 +102,7 @@ async def main():
                 if prompt.lower() in ("exit", "quit"):
                     break
                 response = await agent.chat(prompt)
-                print("\nAgent >", getattr(response, "text", response))
+                print("\nAgent >", response.text() if callable(getattr(response, "text", None)) else getattr(response, "text", response))
             except KeyboardInterrupt:
                 break
 
