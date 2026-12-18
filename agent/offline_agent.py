@@ -92,7 +92,7 @@ cfg = LocalOpenAIAgentConfig(
 
 agent = Agent(cfg)
 
-if __name__ == "__main__":
+async def main():
     print("=== Sovereign Offline Agent (Tippe 'exit' zum Beenden) ===")
     print(f"Arbeitsordner: {WORK_DIR} | Bibliothek: {LIB_PATH}\n")
     while True:
@@ -102,7 +102,11 @@ if __name__ == "__main__":
                 continue
             if prompt.lower() in ("exit", "quit"):
                 break
-            response = agent.chat(prompt)
+            response = await agent.chat(prompt)
             print("\nAgent >", getattr(response, "text", response))
         except KeyboardInterrupt:
             break
+
+if __name__ == "__main__":
+    import asyncio
+    asyncio.run(main())
