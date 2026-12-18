@@ -63,3 +63,57 @@ pip install google-antigravity
 # Disconnect internet and run offline:
 python agent/offline_agent.py
 ```
+
+---
+
+## 4. Curated Offline Knowledge Base (All 29 Repositories)
+
+All repositories below are automatically shallow-cloned (`--depth 1`) into `~/UNIQUANT_Wissensbibliothek` by running `./scripts/setup_library.sh`:
+
+### Lean 4 & Formal Verification
+* **[leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4)** — Core mathematical library & proof tactics for Lean 4
+* **[leanprover/theorem_proving_in_lean4](https://github.com/leanprover/theorem_proving_in_lean4)** — Official reference book & examples for Lean 4
+* **[joesen88/UNIQUANT-Lab-Navier](https://github.com/joesen88/UNIQUANT-Lab-Navier)** — Machine-verified 3D Navier-Stokes, CUDA 128-bit solvers & Lean 4 proofs
+
+### Mathematics
+* **[openai/math](https://github.com/openai/math)** — 752 mathematical manuscripts, reasoning traces & Lean formalizations
+
+### Systems Programming, Algorithms & Compilers
+* **[TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)** — Reference implementations of algorithms in Python
+* **[TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)** — Reference implementations of algorithms in Java
+* **[TheAlgorithms/C](https://github.com/TheAlgorithms/C)** — Reference implementations of algorithms in C
+* **[TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus)** — Reference implementations of algorithms in C++
+* **[isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines)** — Official C++ Core Guidelines by Bjarne Stroustrup & Herb Sutter
+* **[rui314/chibicc](https://github.com/rui314/chibicc)** — Clean, self-contained C compiler reference implementation
+
+### GPU Computing & OpenCL Hardware
+* **[KhronosGroup/OpenCL-Docs](https://github.com/KhronosGroup/OpenCL-Docs)** — Official OpenCL C/C++ API & kernel specifications
+* **[KhronosGroup/OpenCL-SDK](https://github.com/KhronosGroup/OpenCL-SDK)** — OpenCL Software Development Kit & sample kernels
+* **[KhronosGroup/OpenCL-Headers](https://github.com/KhronosGroup/OpenCL-Headers)** — Official OpenCL C headers
+* **[KhronosGroup/OpenCL-CLHPP](https://github.com/KhronosGroup/OpenCL-CLHPP)** — Official OpenCL C++ bindings
+* **[boostorg/compute](https://github.com/boostorg/compute)** — C++ GPU computing library built on OpenCL
+
+### Cryptography & Post-Quantum Security
+* **[PQClean/PQClean](https://github.com/PQClean/PQClean)** — Clean, standalone C implementations of Post-Quantum schemes (ML-KEM, ML-DSA)
+* **[jedisct1/libsodium](https://github.com/jedisct1/libsodium)** — Modern, portable C cryptography library
+
+### AI & Reinforcement Learning
+* **[vwxyzjn/cleanrl](https://github.com/vwxyzjn/cleanrl)** — Clean, single-file Reinforcement Learning implementations (PPO, DQN, SAC)
+* **[karpathy/llm.c](https://github.com/karpathy/llm.c)** — LLM training & inference in pure C/CUDA without heavy frameworks
+
+### Operating Systems, Memory & Dataflow From Scratch
+* **[munificent/craftinginterpreters](https://github.com/munificent/craftinginterpreters)** — Building bytecode VMs, garbage collectors & memory management in C
+* **[mit-pdos/xv6-riscv](https://github.com/mit-pdos/xv6-riscv)** — MIT's clean Unix-like teaching OS for RISC-V in C
+* **[microsoft/mimalloc](https://github.com/microsoft/mimalloc)** — Compact, high-performance general purpose memory allocator
+* **[TimelyDataflow/timely-dataflow](https://github.com/TimelyDataflow/timely-dataflow)** — Low-latency cyclic dataflow computation engine
+* **[kanaka/mal](https://github.com/kanaka/mal)** — Make-a-Lisp: building a language from scratch in 10 incremental steps
+
+### Web Standards & CSS
+* **[mdn/content](https://github.com/mdn/content)** — Complete MDN Web Docs source (HTML, CSS Grid/Flexbox, Web APIs)
+* **[chalarangelo/30-seconds-of-code](https://github.com/chalarangelo/30-seconds-of-code)** — Curated CSS, HTML, and JavaScript code snippets
+
+### Research Papers (Raw Text & Curated Lists)
+* **[dair-ai/ML-Papers-of-the-Week](https://github.com/dair-ai/ML-Papers-of-the-Week)** — Weekly curated Machine Learning research milestones
+* **[terryum/awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers)** — Foundational deep learning papers
+* **[papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love)** — Classic computer science & systems engineering papers
+
