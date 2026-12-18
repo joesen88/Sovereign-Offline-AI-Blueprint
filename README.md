@@ -41,7 +41,7 @@ Instead of forcing one model to handle every task, this blueprint pairs a high-c
 ### Step 1: Install Ollama & Pull Models (One-Time Online Setup)
 ```bash
 sudo apt update && sudo apt install -y curl zstd python3-venv ripgrep
-curl -fsSL https://ollama.com | sh
+curl -fsSL https://ollama.com/install.sh | sh
 
 ollama pull qwen3-coder:30b
 ollama pull qwen2-math:7b
