@@ -1,6 +1,10 @@
 # Sovereign Offline AI for Scientific & Systems Engineering
 **A Reproducible Blueprint for Local LLM Agents, Formal Verification, and Curated Knowledge Bases**
 
+> **Status: Alpha / Experimental Prototype (v0.1-alpha)**  
+> This repository represents an early architectural blueprint and experimental setup. It is currently in an **alpha stage** and requires extensive real-world testing across different hardware configurations, operating systems, and air-gapped workflows. Issues, benchmarks, and pull requests are welcome.
+
+
 **Author:** J. C. Anders (2026)  
 **Target Environment:** Ubuntu Linux (CUDA / NVIDIA GPU, Hybrid VRAM + System RAM)
 
@@ -37,6 +41,14 @@ Instead of forcing one model to handle every task, this blueprint pairs a high-c
 ---
 
 ## 3. Quick Start
+
+### Automated Universal Setup (`install.py`)
+Instead of configuring paths manually, run the hardware-aware installer:
+```bash
+python3 install.py
+```
+It automatically detects your available system RAM and NVIDIA VRAM, recommends matching models, clones all 29 repositories sequentially into your chosen directory, and generates a master `INDEX.md`.
+
 
 ### Step 1: Install Ollama & Pull Models (One-Time Online Setup)
 ```bash
